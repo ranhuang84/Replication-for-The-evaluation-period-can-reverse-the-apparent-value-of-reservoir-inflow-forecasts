@@ -1,0 +1,26 @@
+Finished windows 30
+Finished windows 60
+Finished windows 90
+Finished windows 120
+Finished windows 150
+Finished windows 180
+Finished windows 210
+Finished windows 240
+Finished windows 270
+Finished windows 300
+Finished windows 330
+Finished windows 360
+Finished windows 390
+Finished windows 420
+Finished windows 450
+files        2340
+arms         9300
+endpoints    9244
+dtype: int64
+action_error        5.224603e-08
+interval_error      1.049944e-07
+prediction_error    9.094947e-13
+score_error         2.273737e-13
+flow_error          1.136868e-13
+tail_error          4.547474e-13
+dtype: float64

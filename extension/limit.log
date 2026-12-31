@@ -1,0 +1,21 @@
+6426 4970 21
+season site      start  end       g5    gain   delta  flood  ordered  forced  ceiling  initial       H       S  first
+winter  FOL 2022-12-25   19  -43.582 157.522  22.056  False     True 501.372  157.522   44.112 343.850 501.372      7
+winter  SHA 2023-01-04   19   -8.030  39.594  19.797  False     True  99.977   39.594   39.594  60.383  99.977      6
+winter  SHA 2024-01-14   19   -1.756  49.579   7.806  False     True 104.859   70.414   15.611  55.280 104.859      9
+winter  FOL 2025-02-08   19   -8.800  46.416  11.408  False     True  69.805   65.034   22.816  23.389  69.805      6
+winter  ORO 2025-01-29   19  -51.036 307.036 121.757  False     True 692.300  307.036  243.514 385.264 692.300      6
+winter  ORO 2025-12-15   19  -23.652  88.672  12.845  False     True 244.856   88.672   25.690 156.184 244.856      7
+winter  SHA 2025-12-15   19  -20.483   3.808  13.015  False     True  52.870   75.332   26.031  49.062  52.870      7
+winter  SHA 2025-12-30   19 -156.962  34.965  81.423  False     True 220.509  162.847  162.847 185.544 220.509      7
+ordered losers 30
+spring, winter daily any reverse season  site  start     
+winter  FOL   2022-12-25    13
+              2025-02-08    14
+        ORO   2025-01-29    14
+              2025-12-15    13
+        SHA   2023-01-04    14
+              2024-01-14    11
+              2025-12-15    13
+              2025-12-30    13
+dtype: int64

@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="100.0125mm" viewBox="0 0 1600 889"><rect width="100%" height="100%" fill="white"/>
+<defs><linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6ed8dc"/><stop offset="1" stop-color="#2688b2"/></linearGradient></defs>
+<text x="3" y="44" font-family="Liberation Sans,Arial" font-size="43" font-weight="700" fill="#13384D" text-anchor="start">a</text>
+<text x="54" y="44" font-family="Liberation Sans,Arial" font-size="37" font-weight="700" fill="#13384D" text-anchor="start">How quickly can releases rise?</text>
+<text x="721" y="44" font-family="Liberation Sans,Arial" font-size="43" font-weight="700" fill="#13384D" text-anchor="start">b</text>
+<text x="772" y="44" font-family="Liberation Sans,Arial" font-size="37" font-weight="700" fill="#13384D" text-anchor="start">How much of the advantage was realised?</text>
+<path d="M693 75L693 863" fill="none" stroke="#dce7eb" stroke-width="2" stroke-dasharray="none"/>
+<text x="12" y="101" font-family="Liberation Sans,Arial" font-size="33" font-weight="400" fill="#46657a" text-anchor="start">Folsom   •   25 December 2022 start</text>
+<g transform="translate(22 146) scale(0.87)">
+<rect x="0" y="0" width="208" height="136" fill="#e2f2f4" rx="10"/>
+<circle cx="47" cy="32" r="17" fill="#f5b940" stroke="none" stroke-width="2"/>
+<path d="M0 73 L60 35 L92 62 L120 42 L208 103 L208 128 L0 128" fill="#85aebb" stroke="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M36 50 L60 35 L79 51 L60 47 L53 51 L49 47" fill="#fff" stroke="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 58 L44 76 L79 65 L165 94 L208 66 L208 132 L0 132" fill="#58927c" stroke="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 82 L12 43 L24 82" fill="#256458" stroke="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M16 84 L28 45 L40 84" fill="#256458" stroke="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M179 96 L191 57 L203 96" fill="#256458" stroke="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M167 97 L179 58 L191 97" fill="#256458" stroke="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="0" y="87" width="106" height="46" fill="url(#water)" rx="0"/>
+<rect x="0" y="125" width="208" height="9" fill="#78ccdb" rx="0"/>
+<path d="M98 32 L133 32 L137 76 L159 132 L96 132 L98 32" fill="#ffefd8" stroke="#13384D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M129 32 L136 83 L158 131 L134 131 L118 32" fill="#abbac0" stroke="#13384D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="91" y="29" width="50" height="8" fill="#13384D" rx="0"/>
+<rect x="103" y="8" width="27" height="21" fill="#13384D" rx="0"/>
+<rect x="107" y="12" width="18" height="13" fill="#d4ebee" rx="0"/>
+<rect x="108" y="103" width="22" height="27" fill="#13384D" rx="7"/>
+<path d="M110 110 L126 110 L155 121 L192 133 L110 133" fill="#77cddd" stroke="#1d819b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M114 118.0L151 126" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="none"/>
+</g>
+<g transform="translate(361 146) scale(0.87)">
+<rect x="0" y="0" width="208" height="136" fill="#e2f2f4" rx="10"/>
+<circle cx="47" cy="32" r="17" fill="#f5b940" stroke="none" stroke-width="2"/>
+<path d="M0 73 L60 35 L92 62 L120 42 L208 103 L208 128 L0 128" fill="#85aebb" stroke="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M36 50 L60 35 L79 51 L60 47 L53 51 L49 47" fill="#fff" stroke="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 58 L44 76 L79 65 L165 94 L208 66 L208 132 L0 132" fill="#58927c" stroke="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 82 L12 43 L24 82" fill="#256458" stroke="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M16 84 L28 45 L40 84" fill="#256458" stroke="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M179 96 L191 57 L203 96" fill="#256458" stroke="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M167 97 L179 58 L191 97" fill="#256458" stroke="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="0" y="62" width="106" height="71" fill="url(#water)" rx="0"/>
+<rect x="0" y="125" width="208" height="9" fill="#78ccdb" rx="0"/>
+<path d="M98 32 L133 32 L137 76 L159 132 L96 132 L98 32" fill="#ffefd8" stroke="#13384D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M129 32 L136 83 L158 131 L134 131 L118 32" fill="#abbac0" stroke="#13384D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="91" y="29" width="50" height="8" fill="#13384D" rx="0"/>
+<rect x="103" y="8" width="27" height="21" fill="#13384D" rx="0"/>
+<rect x="107" y="12" width="18" height="13" fill="#d4ebee" rx="0"/>
+<rect x="108" y="103" width="22" height="27" fill="#13384D" rx="7"/>
+<path d="M110 121 L126 121 L155 121 L192 133 L110 133" fill="#77cddd" stroke="#1d819b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M114 123.5L151 126" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="none"/>
+</g>
+<text x="22" y="311" font-family="Liberation Sans,Arial" font-size="34" font-weight="700" fill="#00796e" text-anchor="start">Full forecast</text>
+<text x="361" y="311" font-family="Liberation Sans,Arial" font-size="34" font-weight="700" fill="#b94823" text-anchor="start">Persistence</text>
+<text x="24" y="366" font-family="Liberation Sans,Arial" font-size="30" font-weight="400" fill="#46657a" text-anchor="start">Daily release  (million m³)</text>
+<path d="M82 752.0L635 752.0" fill="none" stroke="#79919c" stroke-width="3" stroke-dasharray="none"/>
+<text x="66" y="762.0" font-family="Liberation Sans,Arial" font-size="29" font-weight="400" fill="#46657a" text-anchor="end">0</text>
+<path d="M82 665.8L635 665.8" fill="none" stroke="#dce7eb" stroke-width="2" stroke-dasharray="none"/>
+<text x="66" y="675.8" font-family="Liberation Sans,Arial" font-size="29" font-weight="400" fill="#46657a" text-anchor="end">20</text>
+<path d="M82 579.6L635 579.6" fill="none" stroke="#dce7eb" stroke-width="2" stroke-dasharray="none"/>
+<text x="66" y="589.6" font-family="Liberation Sans,Arial" font-size="29" font-weight="400" fill="#46657a" text-anchor="end">40</text>
+<path d="M82 493.40000000000003L635 493.40000000000003" fill="none" stroke="#dce7eb" stroke-width="2" stroke-dasharray="none"/>
+<text x="66" y="503.40000000000003" font-family="Liberation Sans,Arial" font-size="29" font-weight="400" fill="#46657a" text-anchor="end">60</text>
+<path d="M82 407.20000000000005L635 407.20000000000005" fill="none" stroke="#dce7eb" stroke-width="2" stroke-dasharray="none"/>
+<text x="66" y="417.20000000000005" font-family="Liberation Sans,Arial" font-size="29" font-weight="400" fill="#46657a" text-anchor="end">80</text>
+<path d="M82 422.84286415516726L638 422.84286415516726" fill="none" stroke="#13384D" stroke-width="2.3" stroke-dasharray="10 7"/>
+<rect x="93.0" y="571.7875730882367" width="36" height="180.21242691176326" fill="#00796e" rx="3"/>
+<rect x="135.0" y="669.4368210149967" width="36" height="82.56317898500333" fill="#b94823" rx="3"/>
+<path d="M178 394L178 756" fill="none" stroke="#46657a" stroke-width="2" stroke-dasharray="7 6"/>
+<rect x="185.0" y="505.9561459192703" width="36" height="246.04385408072972" fill="#00796e" rx="3"/>
+<rect x="227.0" y="603.6053938460301" width="36" height="148.3946061539699" fill="#b94823" rx="3"/>
+<rect x="277.0" y="440.12471875030366" width="36" height="311.87528124969634" fill="#00796e" rx="3"/>
+<rect x="319.0" y="537.7739666770635" width="36" height="214.22603332293647" fill="#b94823" rx="3"/>
+<rect x="369.0" y="422.84286415516726" width="36" height="329.15713584483274" fill="#00796e" rx="3"/>
+<rect x="411.0" y="471.94253950809696" width="36" height="280.05746049190304" fill="#b94823" rx="3"/>
+<rect x="461.0" y="422.84286415516726" width="36" height="329.15713584483274" fill="#00796e" rx="3"/>
+<rect x="503.0" y="422.84286415516726" width="36" height="329.15713584483274" fill="#b94823" rx="3"/>
+<rect x="553.0" y="422.84286415516726" width="36" height="329.15713584483274" fill="#00796e" rx="3"/>
+<rect x="595.0" y="422.84286415516726" width="36" height="329.15713584483274" fill="#b94823" rx="3"/>
+<text x="132" y="797" font-family="Liberation Sans,Arial" font-size="30" font-weight="400" fill="#46657a" text-anchor="middle">5</text>
+<text x="224" y="797" font-family="Liberation Sans,Arial" font-size="30" font-weight="400" fill="#46657a" text-anchor="middle">6</text>
+<text x="316" y="797" font-family="Liberation Sans,Arial" font-size="30" font-weight="400" fill="#46657a" text-anchor="middle">7</text>
+<text x="408" y="797" font-family="Liberation Sans,Arial" font-size="30" font-weight="400" fill="#46657a" text-anchor="middle">8</text>
+<text x="500" y="797" font-family="Liberation Sans,Arial" font-size="30" font-weight="400" fill="#46657a" text-anchor="middle">9</text>
+<text x="592" y="797" font-family="Liberation Sans,Arial" font-size="30" font-weight="400" fill="#46657a" text-anchor="middle">10</text>
+<text x="350" y="852" font-family="Liberation Sans,Arial" font-size="32" font-weight="400" fill="#46657a" text-anchor="middle">Day of the window</text>
+<text x="735" y="101" font-family="Liberation Sans,Arial" font-size="31" font-weight="400" fill="#46657a" text-anchor="start">Capacity advantage  (million m³)</text>
+<rect x="740" y="138" width="46" height="22" fill="#00796e" rx="0"/>
+<text x="802" y="161" font-family="Liberation Sans,Arial" font-size="31" font-weight="400" fill="#13384D" text-anchor="start">Realised</text>
+<rect x="974" y="138" width="46" height="22" fill="#c5e2e2" rx="0"/>
+<text x="1034" y="161" font-family="Liberation Sans,Arial" font-size="31" font-weight="400" fill="#13384D" text-anchor="start">Gap to upper bound</text>
+<path d="M1038.0 217L1038.0 845" fill="none" stroke="#dce7eb" stroke-width="2" stroke-dasharray="none"/>
+<text x="1038.0" y="209" font-family="Liberation Sans,Arial" font-size="29" font-weight="400" fill="#46657a" text-anchor="middle">0</text>
+<path d="M1200.0 217L1200.0 845" fill="none" stroke="#dce7eb" stroke-width="2" stroke-dasharray="none"/>
+<text x="1200.0" y="209" font-family="Liberation Sans,Arial" font-size="29" font-weight="400" fill="#46657a" text-anchor="middle">100</text>
+<path d="M1362.0 217L1362.0 845" fill="none" stroke="#dce7eb" stroke-width="2" stroke-dasharray="none"/>
+<text x="1362.0" y="209" font-family="Liberation Sans,Arial" font-size="29" font-weight="400" fill="#46657a" text-anchor="middle">200</text>
+<path d="M1524.0 217L1524.0 845" fill="none" stroke="#dce7eb" stroke-width="2" stroke-dasharray="none"/>
+<text x="1524.0" y="209" font-family="Liberation Sans,Arial" font-size="29" font-weight="400" fill="#46657a" text-anchor="middle">300</text>
+<text x="736" y="267" font-family="Liberation Sans,Arial" font-size="30" font-weight="700" fill="#13384D" text-anchor="start">FOL</text>
+<text x="825" y="267" font-family="Liberation Sans,Arial" font-size="29" font-weight="400" fill="#46657a" text-anchor="start">25 Dec 22</text>
+<rect x="1038.0" y="240" width="255.18577488427718" height="32" fill="#c5e2e2" rx="3"/>
+<rect x="1038.0" y="240" width="255.18577488427718" height="32" fill="#00796e" rx="2"/>
+<path d="M1293.1857748842772 234L1293.1857748842772 278" fill="none" stroke="#13384D" stroke-width="3.5" stroke-dasharray="none"/>
+<text x="1284.1857748842772" y="266" font-family="Liberation Sans,Arial" font-size="28" font-weight="700" fill="white" text-anchor="end">157.5</text>
+<text x="736" y="344" font-family="Liberation Sans,Arial" font-size="30" font-weight="700" fill="#13384D" text-anchor="start">SHA</text>
+<text x="825" y="344" font-family="Liberation Sans,Arial" font-size="29" font-weight="400" fill="#46657a" text-anchor="start">04 Jan 23</text>
+<rect x="1038.0" y="317" width="64.14193416260332" height="32" fill="#c5e2e2" rx="3"/>
+<rect x="1038.0" y="317" width="64.14193416260355" height="32" fill="#00796e" rx="2"/>
+<path d="M1102.1419341626033 311L1102.1419341626033 355" fill="none" stroke="#13384D" stroke-width="3.5" stroke-dasharray="none"/>
+<text x="1093.1419341626035" y="343" font-family="Liberation Sans,Arial" font-size="28" font-weight="700" fill="white" text-anchor="end">39.6</text>
+<text x="736" y="421" font-family="Liberation Sans,Arial" font-size="30" font-weight="700" fill="#13384D" text-anchor="start">SHA</text>
+<text x="825" y="421" font-family="Liberation Sans,Arial" font-size="29" font-weight="400" fill="#46657a" text-anchor="start">14 Jan 24</text>
+<rect x="1038.0" y="394" width="114.07062833298846" height="32" fill="#c5e2e2" rx="3"/>
+<rect x="1038.0" y="394" width="80.31769365149103" height="32" fill="#00796e" rx="2"/>
+<path d="M1152.0706283329885 388L1152.0706283329885 432" fill="none" stroke="#13384D" stroke-width="3.5" stroke-dasharray="none"/>
+<text x="1109.317693651491" y="420" font-family="Liberation Sans,Arial" font-size="28" font-weight="700" fill="white" text-anchor="end">49.6</text>
+<text x="736" y="498" font-family="Liberation Sans,Arial" font-size="30" font-weight="700" fill="#13384D" text-anchor="start">ORO</text>
+<text x="825" y="498" font-family="Liberation Sans,Arial" font-size="29" font-weight="400" fill="#46657a" text-anchor="start">29 Jan 25</text>
+<rect x="1038.0" y="471" width="497.3985222783256" height="32" fill="#c5e2e2" rx="3"/>
+<rect x="1038.0" y="471" width="497.3985222783258" height="32" fill="#00796e" rx="2"/>
+<path d="M1535.3985222783256 465L1535.3985222783256 509" fill="none" stroke="#13384D" stroke-width="3.5" stroke-dasharray="none"/>
+<text x="1526.3985222783258" y="497" font-family="Liberation Sans,Arial" font-size="28" font-weight="700" fill="white" text-anchor="end">307.0</text>
+<text x="736" y="575" font-family="Liberation Sans,Arial" font-size="30" font-weight="700" fill="#13384D" text-anchor="start">FOL</text>
+<text x="825" y="575" font-family="Liberation Sans,Arial" font-size="29" font-weight="400" fill="#46657a" text-anchor="start">08 Feb 25</text>
+<rect x="1038.0" y="548" width="105.35505186871956" height="32" fill="#c5e2e2" rx="3"/>
+<rect x="1038.0" y="548" width="75.19362437501582" height="32" fill="#00796e" rx="2"/>
+<path d="M1143.3550518687196 542L1143.3550518687196 586" fill="none" stroke="#13384D" stroke-width="3.5" stroke-dasharray="none"/>
+<text x="1104.1936243750158" y="574" font-family="Liberation Sans,Arial" font-size="28" font-weight="700" fill="white" text-anchor="end">46.4</text>
+<text x="736" y="652" font-family="Liberation Sans,Arial" font-size="30" font-weight="700" fill="#13384D" text-anchor="start">ORO</text>
+<text x="825" y="652" font-family="Liberation Sans,Arial" font-size="29" font-weight="400" fill="#46657a" text-anchor="start">15 Dec 25</text>
+<rect x="1038.0" y="625" width="143.64915485761003" height="32" fill="#c5e2e2" rx="3"/>
+<rect x="1038.0" y="625" width="143.64915485761003" height="32" fill="#00796e" rx="2"/>
+<path d="M1181.64915485761 619L1181.64915485761 663" fill="none" stroke="#13384D" stroke-width="3.5" stroke-dasharray="none"/>
+<text x="1172.64915485761" y="651" font-family="Liberation Sans,Arial" font-size="28" font-weight="700" fill="white" text-anchor="end">88.7</text>
+<text x="736" y="729" font-family="Liberation Sans,Arial" font-size="30" font-weight="700" fill="#13384D" text-anchor="start">SHA</text>
+<text x="825" y="729" font-family="Liberation Sans,Arial" font-size="29" font-weight="400" fill="#46657a" text-anchor="start">15 Dec 25</text>
+<rect x="1038.0" y="702" width="122.03751063604363" height="32" fill="#c5e2e2" rx="3"/>
+<rect x="1038.0" y="702" width="6.168185196646618" height="32" fill="#00796e" rx="2"/>
+<path d="M1160.0375106360436 696L1160.0375106360436 740" fill="none" stroke="#13384D" stroke-width="3.5" stroke-dasharray="none"/>
+<text x="1056.1681851966466" y="728" font-family="Liberation Sans,Arial" font-size="28" font-weight="700" fill="#13384D" text-anchor="start">3.8</text>
+<text x="736" y="806" font-family="Liberation Sans,Arial" font-size="30" font-weight="700" fill="#13384D" text-anchor="start">SHA</text>
+<text x="825" y="806" font-family="Liberation Sans,Arial" font-size="29" font-weight="400" fill="#46657a" text-anchor="start">30 Dec 25</text>
+<rect x="1038.0" y="779" width="263.81165831235376" height="32" fill="#c5e2e2" rx="3"/>
+<rect x="1038.0" y="779" width="56.64284593162597" height="32" fill="#00796e" rx="2"/>
+<path d="M1301.8116583123538 773L1301.8116583123538 817" fill="none" stroke="#13384D" stroke-width="3.5" stroke-dasharray="none"/>
+<text x="1106.642845931626" y="805" font-family="Liberation Sans,Arial" font-size="28" font-weight="700" fill="#13384D" text-anchor="start">35.0</text>
+<text x="733" y="854" font-family="Liberation Sans,Arial" font-size="30" font-weight="400" fill="#46657a" text-anchor="start">Vertical marks show the limit set on day 5.</text>
+</svg>

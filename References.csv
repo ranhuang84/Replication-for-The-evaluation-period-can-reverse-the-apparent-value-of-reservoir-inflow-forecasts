@@ -1,0 +1,30 @@
+ref,work,url
+1,Forecast Informed Reservoir Operations Using Ensemble Streamflow Predictions for a Multipurpose Reservoir in Northern California,https://doi.org/10.1029/2019wr026604
+2,Synthetic Forecast Ensembles for Evaluating Forecast Informed Reservoir Operations,https://doi.org/10.1029/2023wr034898
+3,"Brodeur, Z. P., Taylor, W., Herman, J. D. & Steinschneider, S. Synthetic ensemble forecasts: operations-based evaluation and inter-model comparison for reservoir systems across California. *Water Resour. Res.* **61**, e2024WR039324 (2025).",https://doi.org/10.1029/2024WR039324
+4,What Is a Good Forecast? An Essay on the Nature of Goodness in Weather Forecasting,https://doi.org/10.1175/1520-0434(1993)008%3C0281:wiagfa%3E2.0.co;2
+5,Complex relationship between seasonal streamflow forecast skill and value in reservoir operations,https://doi.org/10.5194/hess-21-4841-2017
+6,Value of long‐term streamflow forecasts to reservoir operations for water supply in snow‐dominated river catchments,https://doi.org/10.1002/2015wr017864
+7,The Science of NOAA's Operational Hydrologic Ensemble Forecast Service,https://doi.org/10.1175/bams-d-12-00081.1
+8,Generating Ensemble Streamflow Forecasts: A Review of Methods and Approaches Over the Past 40 Years,https://doi.org/10.1029/2020wr028392
+9,Determining forecast and decision horizons for reservoir operations under hedging policies,https://doi.org/10.1029/2008wr006978
+10,Determining Inflow Forecast Horizon for Reservoir Operation,https://doi.org/10.1029/2019wr025226
+11,"Dong, X. *Appropriate Flow Forecasting for Reservoir Operation*. PhD thesis, Univ. Twente, ch. 2 (2005).",https://ris.utwente.nl/ws/files/6119745/thesis_Dong.pdf
+12,Combining Short-Term and Long-Term Reservoir Operation Using Infinite Horizon Model Predictive Control,https://doi.org/10.1061/(asce)ir.1943-4774.0001063
+13,Constrained model predictive control: Stability and optimality,https://doi.org/10.1016/s0005-1098(99)00214-9
+14,Model Predictive Control of water resources systems: A review and research agenda,https://doi.org/10.1016/j.arcontrol.2023.03.013
+15,Mass Curve and Reservoir Design,https://doi.org/10.1007/978-1-4020-4410-6_21
+16,Optimal Operation of Multireservoir Systems: State-of-the-Art Review,https://doi.org/10.1061/(asce)0733-9496(2004)130:2(93)
+17,Optimization methods in water system operation,https://doi.org/10.1002/wat2.1756
+18,Folsom Dam and Lake Water Control Manual,https://water.usace.army.mil/cda/documents/wc/3098/Folsom2019WCManual%5BR%5D.pdf
+19,Hourly ensemble product archive,https://www.cnrfc.noaa.gov/ensembleHourlyProductCSV.php
+20,Hourly HEFS CSV download documentation,https://www.cnrfc.noaa.gov/documentation/hourlyHefsCsvDownload.pdf
+20,HEFS at CNRFC,https://www.cnrfc.noaa.gov/documentation/hefsAtCnrfc.pdf
+21,California Data Exchange Center,https://cdec.water.ca.gov/
+22,Introduction to Stochastic Programming,https://doi.org/10.1007/978-1-4614-0237-4
+23,"Strictly Proper Scoring Rules, Prediction, and Estimation",https://doi.org/10.1198/016214506000001437
+24,Robust Estimation of a Location Parameter,https://doi.org/10.1214/aoms/1177703732
+25,Robustness in stochastic programs with risk constraints,https://doi.org/10.1007/s10479-010-0824-9
+26,"Dupačová, J. Risk objectives in two-stage stochastic programming models. *Kybernetika* **44**, 227–242 (2008).",https://www.kybernetika.cz/content/2008/2/227
+27,Parallelizing the dual revised simplex method,https://doi.org/10.1007/s12532-017-0130-5
+28,"Shapley, L. S. A value for n-person games (1953)",https://doi.org/10.1515/9781400881970-018

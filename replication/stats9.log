@@ -1,0 +1,106 @@
+season  status       
+spring  ok               216
+winter  inflow             2
+        ok               249
+        prior_release      1
+dtype: int64
+r8 direct checks 23222 1.1368683772161603e-13
+day 5 season  end    sample site   N      DH      DS      MH      MS       D       M   delta     dH      dS  median  win  lose  betterM  worseM
+spring    5 available  all 216 13.3798 13.4518 13.5648 13.6030  0.0720  0.0382 -0.0338 0.1849  0.1511     0.0   33    22       11      13
+spring    5 available  FOL  72  6.6178  6.6749  6.6703  6.7820  0.0571  0.1117  0.0546 0.0525  0.1071     0.0   13     5        6       2
+spring    5 available  ORO  72 11.8838 11.7587 12.0180 11.8301 -0.1251 -0.1878 -0.0627 0.1341  0.0714     0.0    6     8        2       3
+spring    5 available  SHA  72 21.6380 21.9219 22.0060 22.1968  0.2840  0.1908 -0.0932 0.3681  0.2749     0.0   14     9        3       8
+winter    5 available  all 249 35.9304 35.3690 38.3882 35.4206 -0.5615 -2.9676 -2.4061 2.4578  0.0516     0.0   44    55       21      37
+winter    5 available  FOL  83 19.1339 18.2165 22.9069 18.4468 -0.9174 -4.4601 -3.5427 3.7730  0.2304     0.0   17    16       10      12
+winter    5 available  ORO  84 35.7041 35.9464 37.6624 35.9484  0.2423 -1.7140 -1.9564 1.9583  0.0019     0.0   12    16        4      11
+winter    5 available  SHA  82 53.1636 52.1391 54.8018 52.0608 -1.0245 -2.7410 -1.7164 1.6381 -0.0783     0.0   15    23        7      14
+tail season  end   N       D       M   delta      dH      dS
+spring    5 216  0.0720  0.0382 -0.0338  0.1849  0.1511
+spring    6 216  0.0720  0.0382 -0.0338  0.1849  0.1511
+spring    8 216  0.0720  0.0382 -0.0338  0.1849  0.1511
+spring   12 216  0.0720  0.0382 -0.0338  0.1849  0.1511
+spring   19 216  0.0720  0.0382 -0.0338  0.1849  0.1511
+winter    5 243 -0.5753 -3.0409 -2.4655  2.5185  0.0529
+winter    6 243 -0.1038 -1.6982 -1.5944  1.5561 -0.0383
+winter    8 243 -0.1698  1.4716  1.6413 -1.6789 -0.0376
+winter   12 243 -0.0360  1.8870  1.9230 -1.9644 -0.0414
+winter   19 243  0.0265  1.9739  1.9474 -1.9896 -0.0423
+timing     season    N       D       M   delta
+8   spring  216  0.0720  0.0382 -0.0338
+88  winter  240 -0.5837 -3.0801 -2.4964
+              total        C      top     low
+season arm                                   
+spring DH    7.6221  13.3798   4.4640  3.5455
+       DS    7.6941  13.4518   4.4853  3.5749
+       MH    7.8070  13.5648   4.5209  3.5709
+       MS    7.8452  13.6030   4.4967  3.6280
+winter DH    8.7495  35.9304  15.0008  4.7627
+       DS    8.1881  35.3690  15.7303  3.7246
+       MH   11.2073  38.3882  14.8538  6.0946
+       MS    8.2397  35.4206  15.6886  3.7437
+arm            D       M
+season j                
+spring 1  0.0576  0.0576
+       2 -0.0199 -0.0199
+       3 -0.0893 -0.0843
+       4  0.1152  0.0803
+       5  0.0084  0.0045
+winter 1  0.2207  0.2207
+       2  0.0571 -0.0935
+       3 -0.4069 -0.9888
+       4 -0.4452 -1.1634
+       5  0.0128 -0.9425
+spring largest changes
+site      start      D      M    dH     dS  delta
+ SHA 2024-03-15  0.000 -6.088 6.088  0.000 -6.088
+ SHA 2023-05-04 -0.856  4.744 4.432 10.032  5.600
+ FOL 2023-03-25 -0.049  3.161 2.585  5.795  3.210
+ ORO 2023-04-09 -2.929 -6.042 8.134  5.021 -3.113
+intersection                 count   mean
+improved same               
+False    False     16 -0.251
+         True      81 -0.058
+True     False     28  0.682
+         True      91 -0.023
+loo           D       M   delta
+min  0.0283 -0.0122 -0.0696
+max  0.1105  0.0725  0.0113
+influential season  end    sample metric  dates  average  date_average   max_date  drop_max   min_date  drop_min
+spring    5 available      D     72   0.0720        0.0720 2025-03-25    0.0179 2024-04-09    0.1035
+spring    5 available      M     72   0.0382        0.0382 2025-03-25   -0.0112 2024-04-09    0.0801
+spring    5 available  delta     72  -0.0338       -0.0338 2023-05-04   -0.0605 2024-03-15   -0.0057
+D changes 216 0 reversals 0
+M changes 216 0 reversals 0
+winter largest changes
+site      start        D        M     dH     dS   delta
+ ORO 2025-01-29   35.466  -51.036 86.502  0.000 -86.502
+ SHA 2025-12-30  -81.078 -156.962 75.884  0.000 -75.884
+ FOL 2023-01-04   13.487  -62.163 94.281 18.632 -75.649
+ FOL 2025-01-29 -117.617 -181.917 64.300  0.000 -64.300
+intersection                 count   mean
+improved same               
+False    False     18 -8.043
+         True      57 -0.506
+True     False     52 -5.386
+         True     122 -2.338
+loo           D       M   delta
+min -0.9438 -3.5683 -2.8056
+max -0.0775 -1.9369 -1.7188
+influential season  end    sample metric  dates  average  date_average   max_date  drop_max   min_date  drop_min
+winter    5 available      D     84  -0.5615       -0.5616 2024-01-19   -0.8703 2025-12-30   -0.0418
+winter    5 available      M     84  -2.9676       -3.0047 2024-01-19   -3.3106 2025-12-30   -1.9312
+winter    5 available  delta     84  -2.4061       -2.4431 2023-01-29   -2.4475 2025-01-29   -1.8192
+D changes 243 16 reversals 5
+M changes 243 24 reversals 8
+season  delta
+spring  0.000     28
+        0.001     62
+        0.010    206
+        0.050    216
+winter  0.000     45
+        0.001    158
+        0.010    216
+        0.050    248
+Name: f, dtype: int64
+spring cert 165 101 178
+winter cert 144 91 193

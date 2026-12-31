@@ -1,0 +1,44 @@
+winter mean gains {5: -3.040852, 6: -1.698211, 8: 1.471557, 12: 1.887022, 19: 1.9739}
+all 243 peak grew in full, persistence, both 32 35 30
+unchanged gain 219 peak grew in full, persistence, both 13 13 13
+day 5 to 19 sign transition (rows=5, cols=19)
+col_0     negative  positive  zero
+row_0                             
+negative        42         8     5
+positive         0        42     2
+zero             1         0   143
+Three leading start dates and individual site changes
+ year site      start     change
+ 2022  FOL 2022-12-25 201.104576
+ 2022  ORO 2022-12-25  38.770059
+ 2022  SHA 2022-12-25  14.223619
+ 2024  FOL 2025-01-29  -8.989570
+ 2024  ORO 2025-01-29 358.072281
+ 2024  SHA 2025-01-29  82.306180
+ 2025  FOL 2025-12-30   0.000000
+ 2025  ORO 2025-12-30   0.000000
+ 2025  SHA 2025-12-30 191.926963
+Top three net shares start
+2025-01-29    0.35401
+2022-12-25    0.20852
+2025-12-30    0.15750
+dtype: float64
+All pairs 3486 negative at day 8,19; max5,min8,min19 1 0 -1.110551565992161 -0.24750709780086735 0.20753752131303285
+spring mean gains {5: 0.038223, 6: 0.038223, 8: 0.038223, 12: 0.038223, 19: 0.038223}
+all 216 peak grew in full, persistence, both 0 0 0
+unchanged gain 216 peak grew in full, persistence, both 0 0 0
+day 5 to 19 sign transition (rows=5, cols=19)
+col_0     negative  positive  zero
+row_0                             
+negative        22         0     0
+positive         0        33     0
+zero             0         0   161
+First divergence FOL 2025-01-29 1 overlap -0.004195 H, S optimal intervals 2.82748 2.82748 2.83168 2.83174
+First divergence ORO 2025-01-29 1 overlap -0.008169 H, S optimal intervals 10.56458 10.56458 10.57275 10.58761
+First divergence SHA 2025-01-29 1 overlap -0.147196 H, S optimal intervals 13.70666 13.70666 13.55369 13.55946
+First divergence FOL 2022-12-25 1 overlap -0.000396 H, S optimal intervals 4.58534 4.58534 4.58484 4.58495
+First divergence ORO 2022-12-25 1 overlap -0.160025 H, S optimal intervals 4.508 4.508 4.66802 4.68488
+First divergence SHA 2022-12-25 1 overlap -0.224831 H, S optimal intervals 7.17459 7.21474 6.94857 6.94976
+First divergence FOL 2025-12-30 1 overlap -0.005073 H, S optimal intervals 14.94375 14.94375 14.93867 14.93867
+First divergence ORO 2025-12-30 2 overlap -5.504285 H, S optimal intervals 41.12806 41.12806 30.62268 35.62378
+First divergence SHA 2025-12-30 2 overlap -18.82503 H, S optimal intervals 53.57397 53.57397 33.63498 34.74894

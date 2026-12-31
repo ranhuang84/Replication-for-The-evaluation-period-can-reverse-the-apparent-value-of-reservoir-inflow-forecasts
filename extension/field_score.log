@@ -1,0 +1,155 @@
+FOL
+                        min          max
+season rule                             
+spring residual  410.594409  1131.972436
+       zero      410.750989  1133.569477
+winter residual  182.498442   759.555698
+       zero      182.703873   760.132835
+season     rule  end   peak  deficit  above_days  retained
+spring residual    5  0.001    0.225         0.0     0.245
+spring residual    8  0.001   -0.009         0.0     0.023
+spring residual   10  0.001    0.110         0.0     0.123
+spring residual   19  0.001   -0.029         0.0     0.004
+spring     zero    5  0.001    0.222         0.0     0.245
+spring     zero    8  0.001   -0.016         0.0     0.023
+spring     zero   10  0.001    0.102         0.0     0.123
+spring     zero   19  0.001   -0.011         0.0     0.004
+winter residual    5 -0.005   -2.562         0.0    -2.713
+winter residual    8 -0.017   -2.671         0.0    -4.444
+winter residual   10 -0.017   -3.955         0.0    -5.525
+winter residual   19 -0.017   -4.183         0.0    -5.465
+winter     zero    5 -0.005   -2.560         0.0    -2.713
+winter     zero    8 -0.017   -2.672         0.0    -4.444
+winter     zero   10 -0.017   -3.951         0.0    -5.525
+winter     zero   19 -0.017   -4.175         0.0    -5.465
+('spring', 'residual') peak 59 0 0 1 0 58
+('spring', 'residual') deficit 59 1 2 4 4 51
+('spring', 'residual') retained 59 2 3 6 5 48
+('spring', 'zero') peak 59 0 0 1 0 58
+('spring', 'zero') deficit 59 1 1 3 3 53
+('spring', 'zero') retained 59 2 3 6 5 48
+('winter', 'residual') peak 73 0 0 0 1 72
+('winter', 'residual') deficit 73 5 0 27 17 29
+('winter', 'residual') retained 73 8 1 27 18 28
+('winter', 'zero') peak 73 0 0 0 1 72
+('winter', 'zero') deficit 73 5 0 27 16 30
+('winter', 'zero') retained 73 8 1 27 18 28
+      season  year       start  ...    deficit  above_days   retained
+4602  winter  2024  2025-01-29  ... -94.128390           0 -94.128390
+4605  winter  2024  2025-01-29  ... -58.844526           0 -58.844526
+4616  winter  2024  2025-01-29  ...   0.222233           0   0.222233
+4621  winter  2024  2025-01-29  ... -94.128390           0 -94.128390
+4624  winter  2024  2025-01-29  ... -58.844526           0 -58.844526
+4635  winter  2024  2025-01-29  ...   0.222233           0   0.222233
+
+[6 rows x 9 columns]
+ORO
+                         min          max
+season rule                              
+spring residual  1694.021872  4351.794975
+       zero      1695.528246  4353.921283
+winter residual  1359.876011  3606.316459
+       zero      1359.977340  3606.686147
+season     rule  end   peak  deficit  above_days  retained
+spring residual    5 -0.038   -0.010       0.000     0.114
+spring residual    8 -0.031   -0.199       0.000    -0.160
+spring residual   10 -0.035   -0.070       0.000    -0.010
+spring residual   19 -0.035   -0.134       0.000    -0.073
+spring     zero    5 -0.038   -0.010       0.000     0.114
+spring     zero    8 -0.031   -0.192       0.000    -0.160
+spring     zero   10 -0.035   -0.070       0.000    -0.010
+spring     zero   19 -0.035   -0.138       0.000    -0.073
+winter residual    5 -0.232   -1.324       0.000    -2.386
+winter residual    8  2.906   -1.134       0.019    -3.894
+winter residual   10  2.906   -0.900       0.019    -4.866
+winter residual   19  9.240   -1.337       0.241   -10.521
+winter     zero    5 -0.233   -1.328       0.000    -2.386
+winter     zero    8  2.902   -1.144       0.019    -3.894
+winter     zero   10  2.902   -0.895       0.019    -4.866
+winter     zero   19  9.270   -1.298       0.241   -10.521
+('spring', 'residual') peak 54 0 0 1 4 49
+('spring', 'residual') deficit 54 0 0 6 4 44
+('spring', 'residual') retained 54 0 1 8 4 42
+('spring', 'zero') peak 54 0 0 1 4 49
+('spring', 'zero') deficit 54 0 0 6 4 44
+('spring', 'zero') retained 54 0 1 8 4 42
+('winter', 'residual') peak 54 1 0 5 0 49
+('winter', 'residual') deficit 54 0 1 10 14 30
+('winter', 'residual') retained 54 0 2 10 19 25
+('winter', 'zero') peak 54 1 0 5 0 49
+('winter', 'zero') deficit 54 0 1 9 14 31
+('winter', 'zero') retained 54 0 2 10 19 25
+      season  year       start  ...    deficit  above_days    retained
+3690  winter  2024  2025-01-29  ... -53.223579           0 -121.756979
+3693  winter  2024  2025-01-29  ...   0.000000           1 -153.518062
+3704  winter  2024  2025-01-29  ...   0.000000           7 -133.270760
+3709  winter  2024  2025-01-29  ... -53.200521           0 -121.756979
+3712  winter  2024  2025-01-29  ...   0.000000           1 -153.518062
+3723  winter  2024  2025-01-29  ...   0.000000           7 -133.270760
+
+[6 rows x 9 columns]
+SHA
+                         min          max
+season rule                              
+spring residual  2101.589441  5496.603584
+       zero      2103.642439  5501.677382
+winter residual  1662.688351  4925.819201
+       zero      1663.247505  4925.829485
+season     rule  end   peak  deficit  above_days  retained
+spring residual    5 -0.003    0.087       0.000    -0.126
+spring residual    8 -0.003   -0.168       0.015    -0.365
+spring residual   10 -0.003   -0.214       0.015    -0.183
+spring residual   19 -0.003    0.385       0.015     0.410
+spring     zero    5 -0.003    0.124       0.000    -0.126
+spring     zero    8 -0.003   -0.178       0.015    -0.365
+spring     zero   10 -0.003   -0.160       0.015    -0.183
+spring     zero   19 -0.003    0.436       0.015     0.410
+winter residual    5  0.000   -0.341       0.000    -2.515
+winter residual    8  1.202   -1.615       0.023    -4.617
+winter residual   10  1.202    0.036       0.023    -4.403
+winter residual   19  3.642    0.884       0.023    -3.324
+winter     zero    5  0.000   -0.338       0.000    -2.515
+winter     zero    8  1.202   -1.623       0.023    -4.617
+winter     zero   10  1.202    0.049       0.023    -4.403
+winter     zero   19  3.642    0.883       0.023    -3.324
+('spring', 'residual') peak 66 0 0 1 2 63
+('spring', 'residual') deficit 66 4 4 16 20 30
+('spring', 'residual') retained 66 6 6 16 21 29
+('spring', 'zero') peak 66 0 0 1 2 63
+('spring', 'zero') deficit 66 3 3 13 15 38
+('spring', 'zero') retained 66 6 6 16 21 29
+('winter', 'residual') peak 43 0 0 3 0 40
+('winter', 'residual') deficit 43 3 1 11 8 24
+('winter', 'residual') retained 43 5 3 12 13 18
+('winter', 'zero') peak 43 0 0 3 0 40
+('winter', 'zero') deficit 43 3 1 11 7 25
+('winter', 'zero') retained 43 5 3 12 13 18
+      season  year       start  ... deficit  above_days   retained
+3918  winter  2024  2025-01-29  ...     0.0           0 -43.807171
+3921  winter  2024  2025-01-29  ...     0.0           1 -51.686676
+3932  winter  2024  2025-01-29  ...     0.0           1 -24.702295
+3937  winter  2024  2025-01-29  ...     0.0           0 -43.807171
+3940  winter  2024  2025-01-29  ...     0.0           1 -51.686676
+3951  winter  2024  2025-01-29  ...     0.0           1 -24.702295
+
+[6 rows x 9 columns]
+                  n   peak  short  retained
+season site end                            
+spring FOL  5    59  0.001  0.225     0.245
+            19   59  0.001 -0.029     0.004
+       ORO  5    54 -0.038 -0.010     0.114
+            19   54 -0.035 -0.134    -0.073
+       SHA  5    66 -0.003  0.087    -0.126
+            19   66 -0.003  0.385     0.410
+winter FOL  5    73 -0.005 -2.562    -2.713
+            19   73 -0.017 -4.183    -5.465
+       ORO  5    54 -0.232 -1.324    -2.386
+            19   54  9.240 -1.337   -10.521
+       SHA  5    43  0.000 -0.341    -2.515
+            19   43  3.642  0.884    -3.324
+             peak  deficit  retained
+season end                          
+spring 5   -0.012    0.103     0.069
+       19  -0.011    0.092     0.130
+winter 5   -0.076   -1.607    -2.559
+       19   3.849   -1.997    -6.529

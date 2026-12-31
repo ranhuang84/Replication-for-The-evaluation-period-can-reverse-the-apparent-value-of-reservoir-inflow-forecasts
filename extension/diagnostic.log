@@ -1,0 +1,69 @@
+end
+5    -3.040852
+6    -1.698211
+7     0.859191
+8     1.471557
+9     1.690541
+10    1.841762
+11    1.898829
+12    1.887022
+13    1.887022
+14    1.887022
+15    1.878139
+16    1.967302
+17    1.969911
+18    1.973900
+19    1.973900
+dtype: float64
+                n  stable  switch  changed
+season first                              
+spring 0      137     136       0        0
+       1       44      37       0        0
+       2        7       7       0        0
+       3       13      12       0        0
+       4        9       8       0        0
+       5        6       6       0        0
+winter 0      112     109       0        0
+       1       70      42       4       12
+       2       17      16       2        4
+       3       18      17       2        4
+       4       16      16       0        3
+       5       10      10       0        1
+season  year site      start      g5    g19  stable  disjoint  first  switch  changed    Hr     Hd     Hp  Hexcess  Hgrowth    Sr    Sd     Sp  Sexcess  Sgrowth
+winter  2022  FOL 2022-12-25  -43.58 157.52    True      True      1    True     True 41.81 -30.61  61.22   282.63   282.63 19.16 -8.55  17.64   483.74   483.74
+winter  2022  SHA 2023-01-04   -8.03  39.59    True     False      3    True     True 84.28  -6.42  34.78    25.60    25.60 73.02 13.38  26.75    73.22    73.22
+winter  2023  SHA 2024-01-14   -1.76  49.58   False      True      1    True     True 18.57 -16.76  36.14     0.00    19.14 11.64 -8.96  34.39    70.47    70.47
+winter  2024  FOL 2025-02-08   -8.80  46.42    True     False      2    True     True 17.77 -10.17  20.34     3.05     3.05 11.87  1.24  11.54    58.26    58.26
+winter  2024  ORO 2025-01-29  -51.04 307.04    True      True      1    True     True 80.58 -53.20 188.15   197.11   197.11 46.56 68.56 137.11   555.19   555.19
+winter  2025  ORO 2025-12-15  -23.65  88.67    True     False      3    True     True 29.52 -16.06  32.12   124.06   124.06 19.02 -3.21   8.47   236.39   236.39
+winter  2025  SHA 2025-12-15  -20.48   3.81    True      True      1    True     True 35.28 -12.00  24.01     0.00    25.06 27.07  1.01   3.52    49.35    49.35
+winter  2025  SHA 2025-12-30 -156.96  34.96    True     False      2    True     True 81.73 -74.57 185.54     0.00     0.00 78.79  6.85  28.58   191.93   191.93
+resid season  end
+winter  7       3
+        8       6
+        9       6
+        10     13
+        11     15
+        12     19
+        13     23
+        14     21
+        15     29
+        16     33
+        17     37
+        18     41
+        19     41
+dtype: int64
+spring first     0   1  2   3  4  5
+stable                      
+False     1   7  0   1  1  0
+True    136  37  7  12  8  6 first    0   1  2  3  4  5
+row_0                     
+False    0  41  5  5  4  0
+True   137   3  2  8  5  6
+winter first     0   1   2   3   4   5
+stable                         
+False     3  28   1   1   0   0
+True    109  42  16  17  16  10 first    0   1   2  3   4  5
+row_0                       
+False    0  68  14  9   6  3
+True   112   2   3  9  10  7

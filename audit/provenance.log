@@ -1,0 +1,10 @@
+Extraordinary file dates 33 site-windows 9 distinct init dates 11 dates ['2019-12-20', '2019-12-25', '2019-12-30'] lead range 7.469722222222222 23.871666666666666
+FOL valid baseline days 3284 quantile cfs 31215.290000000037
+FOL 2026-01-24 follow-up missing/negative [('2026-02-08', nan)]
+FOL 2026-01-29 follow-up missing/negative [('2026-02-08', nan)]
+FOL 2026-02-03 follow-up missing/negative [('2026-02-08', nan)]
+ORO valid baseline days 3286 quantile cfs 36461.15000000002
+SHA valid baseline days 3284 quantile cfs 37309.520000000004
+SHA 2026-01-24 follow-up missing/negative [('2026-02-08', nan)]
+SHA 2026-01-29 follow-up missing/negative [('2026-02-08', nan)]
+SHA 2026-02-03 follow-up missing/negative [('2026-02-08', nan)]

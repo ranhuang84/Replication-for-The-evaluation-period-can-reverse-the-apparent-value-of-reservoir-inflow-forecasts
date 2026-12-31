@@ -1,0 +1,11 @@
+Five releases x four arms x 465 windows, mass balance, ramps, running capacity and Fig. 2a OK
+Top three share of net change 0.7200271539337255
+Winter matched means and deletion extrema [[-3.041 -0.575 -3.672 -1.937]
+ [-1.698 -0.104 -1.996 -0.8  ]
+ [ 1.472 -0.17   0.777  1.796]
+ [ 1.887 -0.036  1.194  2.283]
+ [ 1.974  0.027  1.195  2.385]]
+Figs. 2–4 OK
+Shasta H capacity at 5, 6 and 8 185.54443326553923 185.54443326553923 185.54443326553923
+Shasta S capacity at 5, 6 and 8 28.58218986350533 104.12085684961559 220.50915297641941
+Shasta lower bounds and attainment OK
